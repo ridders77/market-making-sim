@@ -9,6 +9,9 @@ execution. Every result is reported over many paired hours or episodes, with 95%
 Fitted parameters and learned policies are always tested on later, unseen days, and the main tests were
 pre-registered before the test data was scored.
 
+**Built with** Python 3.13, NumPy, pandas, SciPy, Matplotlib and Streamlit · 160 pytest tests · 20 days of
+Binance tick data (2023–24) · strict calibration/test split · MIT licence.
+
 ![The study at a glance](results/summary.png)
 *The whole story in five panels, all built from cached results (`scripts/make_summary_figure.py`).*
 
@@ -24,7 +27,7 @@ pre-registered before the test data was scored.
 - **Nothing profits at the touch for a participant at the back of the queue.** All **108 of 108** scenarios lose
   money, with every 95% CI below zero: 4 touch strategies × 3 cancel rules × 3 latencies (0/100/300 ms) × 3 maker fees
   (−0.5/0/+2 bp). The best case is −5.6 [−7.7, −3.7] USDT/h.
-- **Sweep fills are the problem, not queue fills.** 58% of our touch volume is filled by sweeps through our price.
+- **Sweep fills are the problem, not queue fills.** Sweeps through our price make up 58% of our fill volume at the touch.
   Within 60 s the price moves **4.94 [4.62, 5.24] USDT/BTC** (1.1 bp) against those fills, against
   **1.46 [1.28, 1.64]** (0.35 bp) for fills from the queue. A 0.5 bp rebate (~2 USDT/BTC) would pay for queue fills
   but never for sweeps.

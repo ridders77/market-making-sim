@@ -115,7 +115,7 @@ Pessimistic: Q = 2. Optimistic: Q = 1.5. The cap Q ≤ 2.5 does not bind. A late
 under every rule.
 
 **Result.** All 108 scenarios lose with CI below zero. At 0 bp, always-at-touch loses −74 USDT/h; with the best rebate
-the least-bad case is −5.6 [−7.7, −3.7]. Sweeps make up 58% of our touch volume, with a 60 s markout of 4.94 USDT/BTC
+the least-bad case is −5.6 [−7.7, −3.7]. Sweeps make up 58% of our fill volume at the touch, with a 60 s markout of 4.94 USDT/BTC
 against 1.46 for queue fills. Per BTC every touch variant loses about the same ~0.8 bp: the "improvements" come from
 trading less, not from better fills.
 
