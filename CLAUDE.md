@@ -11,7 +11,7 @@ A Python research project on optimal market making. A simulated market maker quo
 
 The simulator is calibrated to real BTCUSDT data from Binance's free public data (data.binance.vision). It also includes informed traders, who cause adverse selection.
 
-The owner is a first-year maths student building this for quant trading internship applications. He must be able to explain every formula and design choice in an interview. Maths code must be clear and commented, with derivations in docstrings. Prefer simple, explainable methods over clever ones.
+Maths code must be clear and commented, with derivations in docstrings. Prefer simple, explainable methods over clever ones.
 
 ## Ground rules (never break these)
 
@@ -63,17 +63,6 @@ Mean and std of final P&L, a Sharpe-like ratio (mean/std), mean and std of final
 - Type hints and short docstrings. `logging`, not `print`, in library code.
 - Windows: use pathlib, no hard-coded `/` paths.
 - Small commits with clear messages after each working step; push to the private repo.
-
-## How the owner works
-
-He has little time and runs each stage unattended in auto mode. Don't ask him questions. Decide, log the decision in DECISIONS.md and carry on. At the end of each stage give him:
-
-1. What was built
-2. The headline result in 2–3 sentences
-3. One or two commands to check it
-4. Anything that needs his decision
-
-Then stop.
 
 ## Stages
 

@@ -204,7 +204,7 @@ results on screen.
 Code written with Claude Code (an AI coding assistant) under my direction. Research design choices, pre-registered tests and every judgement call are logged in DECISIONS.md.
 
 Per-stage reports: [stage 3](results/stage3/REPORT.md) (superseded), [stage 4](results/stage4/REPORT.md),
-[stage 5](results/stage5/REPORT.md). Interview notes: [docs/INTERVIEW_NOTES.md](docs/INTERVIEW_NOTES.md).
+[stage 5](results/stage5/REPORT.md).
 
 ## References
 
