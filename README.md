@@ -1,5 +1,7 @@
 # Market making and execution on real BTCUSDT order-book data
 
+Write-up and a playable version on my website: <https://ridders77.github.io/market-making/>
+
 A research project on two of the most basic jobs in electronic trading: **quoting both sides of the book**
 (market making) and **getting a trade done cheaply** (optimal execution). It starts from the textbook
 Avellaneda–Stoikov model, calibrates it to Binance BTCUSDT perpetual-futures data, measures how much
